@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-09-28T09:51:40.178Z
-modified: 2026-12-22T16:36:18.897Z
+modified: 2026-12-22T16:42:53.909Z
 ---
 
 ![[attachments/Pasted image 20260930153437.png]]
@@ -24,8 +24,4 @@ modified: 2026-12-22T16:36:18.897Z
 [[Осока Пинкачу, аксолотль монах]]
 [[Соллокс, крыса колдун]]
 [[Томми, мышь лучник]]
-
-![[attachments/Pasted image 20261222191727.png|ai]]  
-![[attachments/Pasted image 20261222191908.png]]
-
 
