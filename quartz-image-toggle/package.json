@@ -1,0 +1,26 @@
+
+{
+  "name": "quartz-image-toggle",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/components/index.js",
+  "exports": {
+    "./components": "./dist/components/index.js",
+    "./package.json": "./package.json"
+  },
+  "quartz": {
+    "name": "image-toggle",
+    "displayName": "Image Toggle",
+    "category": "component",
+    "version": "1.0.0",
+    "quartzVersion": ">=5.0.0",
+    "defaultEnabled": true,
+    "components": {
+      "ImageToggle": {
+        "displayName": "Image Toggle",
+        "defaultPosition": "beforeBody",
+        "defaultPriority": 15
+      }
+    }
+  }
+}
