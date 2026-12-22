@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-09-28T09:51:40.178Z
-modified: 2026-12-22T13:14:18.331Z
+modified: 2026-12-22T16:22:52.110Z
 ---
 
 ![[attachments/Pasted image 20260930153437.png]]
@@ -25,8 +25,7 @@ modified: 2026-12-22T13:14:18.331Z
 [[Соллокс, крыса колдун]]
 [[Томми, мышь лучник]]
 
-бубубу
-
-
+![[attachments/Pasted image 20261222191727.png|hide-image]]  
+![[attachments/Pasted image 20261222191908.png]]
 
 
