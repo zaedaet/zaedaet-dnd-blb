@@ -2,3 +2,6 @@
 @use "./syncer";
 
 // put your custom CSS here!
+body {
+    outline: 5px solid red !important;
+}
