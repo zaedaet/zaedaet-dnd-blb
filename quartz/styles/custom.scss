@@ -1,7 +1,28 @@
 @use "./variables.scss" as *;
 @use "./syncer";
 
-// put your custom CSS here!
-body {
-    outline: 5px solid red !important;
+// Скрываем сам checkbox
+#show-spoilers {
+    display: none;
+}
+
+// Оформляем подпись как кнопку
+#show-spoilers + label {
+    display: inline-block;
+    cursor: pointer;
+    padding: 8px 14px;
+    border: 1px solid var(--secondary);
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+// Подсвечиваем кнопку, когда изображения показаны
+#show-spoilers:checked + label {
+    background: var(--secondary);
+    color: white;
+}
+
+// Скрываем spoiler-изображения, пока checkbox не отмечен
+body:has(#show-spoilers:not(:checked)) img[alt="spoiler"] {
+    display: none !important;
 }
