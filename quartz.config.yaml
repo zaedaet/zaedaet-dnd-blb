@@ -42,7 +42,7 @@ configuration:
         textHighlight: "#b3aa0288"
 plugins:
   - source: ./quartz-image-toggle
-    enabled: true
+    enabled: false
     layout:
       position: beforeBody
       priority: 15
