@@ -1,11 +1,10 @@
 ---
 publish: true
 created: 2026-09-28T09:51:40.178Z
-modified: 2026-12-24T09:57:02.642Z
+modified: 2026-12-24T10:55:10.721Z
 ---
 
 ![[attachments/Pasted image 20260930153437.png]]
-
 
 [Основные книги по Bloomburrow](https://www.patreon.com/planeshifted/posts/planeshifted-to-111496496)
 
